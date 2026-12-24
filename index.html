@@ -108,14 +108,14 @@ footer b{color:var(--gold);font-weight:600;font-family:"Noto Nastaliq Urdu",seri
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg>
   <i></i></div>
   <h2 style="font-size:26px;font-weight:700;margin:18px 0 8px;line-height:1.5">خلينا نعرف شغلك صح</h2>
-  <p class="lead">٢٣ سؤال في ٩ أقسام، مش هياخدوا منك ٥ دقايق. املا اللي تعرفه وسيب الباقي، وفي الآخر دوس زرار واحد فالإجابات توصلك على واتساب.</p>
-  <div class="meta"><span class="chip">٥ دقايق</span><span class="chip">بدون تسجيل</span><span class="chip">الإجابات على واتساب</span></div>
+  <p class="lead">١٠ أسئلة في ٥ أقسام، مش هياخدوا منك دقيقتين. املا اللي تعرفه وسيب الباقي، وفي الآخر دوس زرار واحد فالإجابات توصلك على واتساب.</p>
+  <div class="meta"><span class="chip">دقيقتين</span><span class="chip">بدون تسجيل</span><span class="chip">الإجابات على واتساب</span></div>
 </header>
 
 <form id="brief" novalidate>
 
-<section data-title="بيانات النشاط">
-  <div class="sec-head"><span class="num">١</span><h2>بيانات النشاط</h2></div>
+<section data-title="النشاط التجاري">
+  <div class="sec-head"><span class="num">١</span><h2>النشاط التجاري</h2></div>
   <p class="sec-sub">اللي هيظهر للعميل على الموقع.</p>
 
   <div class="field" data-label="اسم النشاط على الموقع" data-required="1">
@@ -130,152 +130,34 @@ footer b{color:var(--gold);font-weight:600;font-family:"Noto Nastaliq Urdu",seri
     <span class="msg">اكتبلنا نوع الشغل في كلمتين.</span>
   </div>
 
-  <div class="field" data-label="المدينة والعنوان" data-required="1">
-    <label class="q" for="f3">المدينة والعنوان <span class="req">*</span></label>
+  <div class="field" data-label="المدينة والعنوان">
+    <label class="q" for="f3">المدينة والعنوان <span class="hint">اختياري</span></label>
     <input id="f3" type="text" name="f3" placeholder="مثال: أسيوط — شارع الجمهورية">
-    <span class="msg">لو النشاط ليه مكان، محتاجينه عشان الخريطة وصفحة التواصل.</span>
-  </div>
-
-  <div class="field" data-label="رقم الواتساب" data-required="1" data-type="phone">
-    <label class="q" for="f4">رقم الواتساب اللي هيستقبل الرسائل <span class="req">*</span></label>
-    <input id="f4" type="tel" name="f4" inputmode="tel" placeholder="01xxxxxxxxx" autocomplete="tel">
-    <span class="msg">الرقم شكله ناقص — اكتبه بالكود زي 01xxxxxxxxx.</span>
-  </div>
-
-  <div class="field" data-label="مواعيد العمل">
-    <label class="q" for="f5">مواعيد العمل <span class="hint">اختياري — لو مفيش مواعيد ثابتة سيبها فاضية</span></label>
-    <input id="f5" type="text" name="f5" placeholder="مثال: يوميًا من ١٠ الصبح لـ ١١ بالليل، الجمعة إجازة">
-  </div>
-
-  <div class="field" data-label="روابط السوشيال ميديا">
-    <label class="q" for="f6">روابط السوشيال ميديا <span class="hint">اختياري — فيسبوك / انستجرام / تيك توك</span></label>
-    <textarea id="f6" name="f6" placeholder="حط كل لينك في سطر"></textarea>
   </div>
 </section>
 
-<section data-title="الهدف">
-  <div class="sec-head"><span class="num">٢</span><h2>الهدف</h2></div>
+<section data-title="الهدف من الموقع">
+  <div class="sec-head"><span class="num">٢</span><h2>الهدف من الموقع</h2></div>
   <p class="sec-sub">الموقع بيتبني على الأساس ده.</p>
 
-  <div class="field" data-label="أهم حاجة عايز الموقع يعملها" data-required="1">
-    <label class="q">أهم حاجة عايز الموقع يعملها؟ <span class="req">*</span></label>
+  <div class="field" data-label="الهدف من الموقع" data-required="1">
+    <label class="q">الهدف من الموقع إيه؟ <span class="req">*</span></label>
     <div class="opts">
-      <label class="opt"><input type="radio" name="f7" value="يعرّف الناس بالنشاط"><span>يعرّف الناس بالنشاط</span></label>
-      <label class="opt"><input type="radio" name="f7" value="ياخد أوردرات"><span>ياخد أوردرات</span></label>
-      <label class="opt"><input type="radio" name="f7" value="حجز مواعيد"><span>حجز مواعيد</span></label>
-      <label class="opt"><input type="radio" name="f7" value="رسايل واتساب مباشرة"><span>رسايل واتساب مباشرة</span></label>
-      <label class="opt"><input type="radio" name="f7" value="يظهر على جوجل"><span>يظهر على جوجل</span></label>
+      <label class="opt"><input type="radio" name="f7" value="موقع تعريفي"><span>موقع تعريفي</span></label>
+      <label class="opt"><input type="radio" name="f7" value="صفحة هبوط"><span>صفحة هبوط</span></label>
+      <label class="opt"><input type="radio" name="f7" value="متجر إلكتروني"><span>متجر إلكتروني</span></label>
     </div>
-    <span class="msg">اختار أهم هدف واحد، والباقي ممكن نضيفه بعدين.</span>
+    <span class="msg">اختار هدف واحد، والباقي ممكن نضيفه بعدين.</span>
   </div>
 
-  <div class="field" data-label="العميل المستهدف">
-    <label class="q" for="f8">مين عميلك المستهدف؟ <span class="hint">اختياري — بس بيساعدنا نكتب بلغته</span></label>
-    <input id="f8" type="text" name="f8" placeholder="مثال: أهالي أسيوط — أو شركات صغيرة — أو طلبة">
-  </div>
-</section>
-
-<section data-title="الصفحات المطلوبة">
-  <div class="sec-head"><span class="num">٣</span><h2>الصفحات</h2></div>
-  <p class="sec-sub">اختار كل الصفحات اللي محتاجها — ممكن تختار أكتر من واحدة.</p>
-
-  <div class="field" data-label="الصفحات المطلوبة" data-required="1">
-    <label class="q">الصفحات المطلوبة <span class="req">*</span></label>
-    <div class="opts">
-      <label class="opt"><input type="checkbox" name="f9" value="رئيسية" checked><span>رئيسية</span></label>
-      <label class="opt"><input type="checkbox" name="f9" value="من نحن"><span>من نحن</span></label>
-      <label class="opt"><input type="checkbox" name="f9" value="خدمات"><span>خدمات</span></label>
-      <label class="opt"><input type="checkbox" name="f9" value="منتجات"><span>منتجات</span></label>
-      <label class="opt"><input type="checkbox" name="f9" value="معرض صور"><span>معرض صور</span></label>
-      <label class="opt"><input type="checkbox" name="f9" value="تواصل"><span>تواصل</span></label>
-    </div>
-    <span class="msg">اختار صفحة واحدة على الأقل.</span>
-  </div>
-</section>
-
-<section data-title="المحتوى">
-  <div class="sec-head"><span class="num">٤</span><h2>المحتوى</h2></div>
-  <p class="sec-sub">الصور والنصوص والأسعار — عشان نعرف هنبدأ بإيه.</p>
-
-  <div class="field" data-label="اللوجو">
-    <label class="q">عندك لوجو؟ <span class="hint">لو عندك ملف، ابعته على واتساب بعد ما تبعت الإجابات</span></label>
-    <div class="opts">
-      <label class="opt"><input type="radio" name="f10" value="أيوه، جاهز وبنفس الألوان"><span>أيوه، جاهز</span></label>
-      <label class="opt"><input type="radio" name="f10" value="عندي حاجة بسيطة ومحتاجة تطوير"><span>عندي بس محتاج تطوير</span></label>
-      <label class="opt"><input type="radio" name="f10" value="لأ، محتاج لوجو جديد"><span>لأ، محتاج لوجو</span></label>
-    </div>
-  </div>
-
-  <div class="field" data-label="صور المنتجات أو المكان">
-    <label class="q">عندك صور للمنتجات أو المكان؟</label>
-    <div class="opts">
-      <label class="opt"><input type="radio" name="f11" value="أيوه، صور نضيفة"><span>أيوه، نضيفة</span></label>
-      <label class="opt"><input type="radio" name="f11" value="عندي صور موبايل ومحتاجة ترتيب"><span>صور موبايل</span></label>
-      <label class="opt"><input type="radio" name="f11" value="لأ، محتاج صور"><span>لأ، محتاج صور</span></label>
-    </div>
-  </div>
-
-  <div class="field" data-label="النصوص">
-    <label class="q">النصوص جاهزة ولا محتاج حد يكتبها؟</label>
-    <div class="opts">
-      <label class="opt"><input type="radio" name="f12" value="جاهزة، هبعتها"><span>جاهزة</span></label>
-      <label class="opt"><input type="radio" name="f12" value="عندي أفكار بس محتاج صياغة"><span>عندي أفكار</span></label>
-      <label class="opt"><input type="radio" name="f12" value="محتاج كتابة من الأول"><span>محتاج كتابة</span></label>
-    </div>
-  </div>
-
-  <div class="field" data-label="قايمة الأسعار">
-    <label class="q">قايمة الأسعار؟</label>
-    <div class="opts">
-      <label class="opt"><input type="radio" name="f13" value="جاهزة وهبعتها"><span>جاهزة</span></label>
-      <label class="opt"><input type="radio" name="f13" value="موجودة ومحتاجة ترتيب"><span>محتاجة ترتيب</span></label>
-      <label class="opt"><input type="radio" name="f13" value="مش عايز أحط أسعار على الموقع"><span>مش عايز أسعار</span></label>
-    </div>
-  </div>
-</section>
-
-<section data-title="الشكل">
-  <div class="sec-head"><span class="num">٥</span><h2>الشكل</h2></div>
-  <p class="sec-sub">ذوقك هو اللي هيحكم على التصميم.</p>
-
-  <div class="field" data-label="ألوان بتحبها">
-    <label class="q" for="f14">ألوان بتحبها أو ألوان نشاطك <span class="hint">اختياري — مثال: ذهبي وأسود، أو أخضر فاتح</span></label>
-    <input id="f14" type="text" name="f14" placeholder="ذهبي وأسود، أو «اختار إنت»">
-  </div>
-
-  <div class="field" data-label="مواقع بتعجبك">
-    <label class="q" for="f15">مواقع بتعجبك؟ <span class="hint">اختياري — لينك أو اسم، حتى لو مش في نفس مجالك</span></label>
-    <textarea id="f15" name="f15" placeholder="حط لينك أو اتنين وحط كل واحد في سطر"></textarea>
-  </div>
-
-  <div class="field" data-label="الشكل العام">
-    <label class="q">بسيط ولا مليان تفاصيل؟</label>
-    <div class="opts">
-      <label class="opt"><input type="radio" name="f16" value="بسيط ونضيف، مساحات فاضية"><span>بسيط ونضيف</span></label>
-      <label class="opt"><input type="radio" name="f16" value="متوازن"><span>متوازن</span></label>
-      <label class="opt"><input type="radio" name="f16" value="مليان تفاصيل وصور"><span>مليان تفاصيل</span></label>
-    </div>
-  </div>
-</section>
-
-<section data-title="الوظائف">
-  <div class="sec-head"><span class="num">٦</span><h2>الوظائف</h2></div>
-  <p class="sec-sub">إيه اللي محتاج يشتغل جوه الموقع؟ اختار اللي تحتاجه.</p>
-
-  <div class="field" data-label="الوظائف المطلوبة">
-    <label class="q">اختار الوظائف</label>
-    <div class="opts">
-      <label class="opt"><input type="checkbox" name="f17" value="زرار واتساب"><span>زرار واتساب</span></label>
-      <label class="opt"><input type="checkbox" name="f17" value="خريطة"><span>خريطة</span></label>
-      <label class="opt"><input type="checkbox" name="f17" value="نموذج تواصل"><span>نموذج تواصل</span></label>
-      <label class="opt"><input type="checkbox" name="f17" value="دفع أونلاين"><span>دفع أونلاين</span></label>
-      <label class="opt"><input type="checkbox" name="f17" value="حجز مواعيد"><span>حجز مواعيد</span></label>
-    </div>
+  <div class="field" data-label="أهم حاجة عايزها في الموقع">
+    <label class="q" for="f8">إيه أهم حاجة عايزها في الموقع؟ <span class="hint">اختياري — سطر واحد يكفي</span></label>
+    <input id="f8" type="text" name="f8" placeholder="مثال: الناس تلاقي رقمنا بسرعة">
   </div>
 </section>
 
 <section data-title="الباقات">
-  <div class="sec-head"><span class="num">٧</span><h2>الباقات</h2></div>
+  <div class="sec-head"><span class="num">٣</span><h2>الباقات</h2></div>
   <p class="sec-sub">اختار اللي قريب من شغلك، ولو مش متأكد سيبها علينا.</p>
 
   <div class="field" data-label="الباقة المختارة">
@@ -292,7 +174,7 @@ footer b{color:var(--gold);font-weight:600;font-family:"Noto Nastaliq Urdu",seri
 </section>
 
 <section data-title="الدومين">
-  <div class="sec-head"><span class="num">٨</span><h2>الدومين</h2></div>
+  <div class="sec-head"><span class="num">٤</span><h2>الدومين</h2></div>
   <p class="sec-sub">عنوان الموقع زي alamatak.com.</p>
 
   <div class="field" data-label="عندك دومين">
@@ -313,29 +195,20 @@ footer b{color:var(--gold);font-weight:600;font-family:"Noto Nastaliq Urdu",seri
   <p class="hint" style="margin-top:8px">والدومين باسمك: سواء مدفوع أو على استضافة مجانية، بعمل الإيميل والباسورد باسمك أو اسم نشاطك، وبجيب الدومين وبسجّله بيهم، وببعتلك الإيميل والباسورد — يعني إنت المالك لوحدك.</p>
 </section>
 
-<section data-title="التسليم">
-  <div class="sec-head"><span class="num">٩</span><h2>التسليم</h2></div>
-  <p class="sec-sub">آخر ٣ أسئلة وخلصنا.</p>
+<section data-title="بيانات التواصل">
+  <div class="sec-head"><span class="num">٥</span><h2>بيانات التواصل</h2></div>
+  <p class="sec-sub">عشان نكلمك ونبعتلك عرض السعر.</p>
 
-  <div class="field" data-label="الميزانية التقريبية">
-    <label class="q">الميزانية التقريبية؟ <span class="hint">عشان نقترح اللي يناسبك، مش أكتر من ميزانيتك</span></label>
-    <div class="opts">
-      <label class="opt"><input type="radio" name="f18" value="من ٥٠ لـ ١٥٠ جنيه"><span>من ٥٠ لـ ١٥٠</span></label>
-      <label class="opt"><input type="radio" name="f18" value="من ٢٠٠ لـ ٥٠٠ جنيه"><span>من ٢٠٠ لـ ٥٠٠</span></label>
-      <label class="opt"><input type="radio" name="f18" value="من ٧٠٠ لـ ١٥٠٠ جنيه"><span>من ٧٠٠ لـ ١٥٠٠</span></label>
-      <label class="opt"><input type="radio" name="f18" value="أكتر من ١٥٠٠ جنيه"><span>أكتر من ١٥٠٠</span></label>
-      <label class="opt"><input type="radio" name="f18" value="مش متأكد، عايز أعرف السعر الأول"><span>مش متأكد</span></label>
-    </div>
+  <div class="field" data-label="الاسم" data-required="1">
+    <label class="q" for="f4">اسمك <span class="req">*</span></label>
+    <input id="f4" type="text" name="f4" placeholder="مثال: محمد أحمد" autocomplete="name">
+    <span class="msg">محتاجين نعرف نكلمك بإيه.</span>
   </div>
 
-  <div class="field" data-label="عايز الموقع امتى">
-    <label class="q" for="f19">عايز الموقع امتى؟ <span class="hint">اختياري — تاريخ أو مدة</span></label>
-    <input id="f19" type="text" name="f19" placeholder="مثال: قبل افتتاح المحل في مارس">
-  </div>
-
-  <div class="field" data-label="مين هيوافق على التصميم">
-    <label class="q" for="f20">مين هيوافق على التصميم؟ <span class="hint">اختياري — لو فيه شريك أو مدير</span></label>
-    <input id="f20" type="text" name="f20" placeholder="مثال: أنا لوحدي">
+  <div class="field" data-label="رقم الواتساب" data-required="1" data-type="phone">
+    <label class="q" for="f5">رقم الواتساب <span class="req">*</span></label>
+    <input id="f5" type="tel" name="f5" inputmode="tel" placeholder="01xxxxxxxxx" autocomplete="tel">
+    <span class="msg">الرقم شكله ناقص — اكتبه بالكود زي 01xxxxxxxxx.</span>
   </div>
 </section>
 
