@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ar-EG" dir="rtl">
+<head>
+<meta charset="utf-8">
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E1014">
+<title>تفاصيل التصميم — علامتك | Alamatak</title>
+<meta name="description" content="خمس أسئلة عن الألوان واللوجو والنصوص والصور وحسابات التواصل — وهنبدأ الشغل.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600&family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E1014'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23C9A227' stroke-width='2.5'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23C9A227'/%3E%3C/svg%3E">
+<style>
+:root{
+  --gold:#C9A227; --gold-soft:#E2C766; --gold-dim:rgba(201,162,39,.16);
+  --ink:#0E1014; --panel:#14171C; --panel-2:#191D23;
+  --line:rgba(201,162,39,.22); --line-soft:rgba(255,255,255,.08);
+  --text:#EFE9DC; --muted:#9A958B; --warn:#E0785F;
+  --r:14px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:var(--ink); color:var(--text);
+  font-family:"Cairo",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:16px; line-height:1.75; -webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(900px 420px at 50% -10%,rgba(201,162,39,.10),transparent 70%);
+  background-repeat:no-repeat;
+}
+.wrap{width:100%;max-width:680px;margin:0 auto;padding:0 18px 60px}
+/* ---------- progress ---------- */
+.progress{position:fixed;inset:0 0 auto 0;height:3px;background:rgba(255,255,255,.06);z-index:50}
+.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold-soft));transition:width .35s ease}
+/* ---------- header ---------- */
+header{padding:34px 0 10px;text-align:center}
+.mark{font-family:"Noto Nastaliq Urdu",serif;color:var(--gold);font-size:38px;line-height:1.9;margin:0;letter-spacing:0}
+.mark span{display:block;font-family:"Cairo",sans-serif;font-size:11px;letter-spacing:.42em;color:var(--muted);margin-top:-6px;text-transform:uppercase}
+.rule{display:flex;align-items:center;justify-content:center;gap:10px;margin:14px 0 0;color:var(--gold)}
+.rule i{display:block;height:1px;width:64px;background:linear-gradient(90deg,transparent,var(--gold))}
+.rule i+i{background:linear-gradient(90deg,var(--gold),transparent)}
+.rule svg{width:14px;height:14px;opacity:.9}
+h1{font-size:26px;line-height:1.5;font-weight:700;margin:20px 0 8px}
+.lead{color:var(--muted);font-size:15px;margin:0 auto;max-width:460px}
+.meta{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:16px}
+.chip{font-size:12px;color:var(--gold-soft);border:1px solid var(--line);background:var(--gold-dim);padding:5px 12px;border-radius:999px}
+/* ---------- sections ---------- */
+section{margin-top:26px;background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--r);padding:18px 16px 20px}
+.sec-head{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.num{flex:0 0 auto;width:28px;height:28px;border-radius:50%;border:1px solid var(--line);color:var(--gold);display:grid;place-items:center;font-size:13px;font-weight:600}
+.sec-head h2{font-size:17px;margin:0;font-weight:600}
+.sec-sub{color:var(--muted);font-size:13px;margin:0 0 14px 0;padding-inline-start:38px}
+.field{padding:14px 0;border-top:1px solid var(--line-soft)}
+.field:first-of-type{border-top:0}
+.field.cond{display:none}
+.field.cond.on{display:block}
+label.q{display:block;font-size:15px;font-weight:600;margin-bottom:9px}
+label.q .req{color:var(--gold);font-size:13px}
+.hint{display:block;color:var(--muted);font-size:12.5px;font-weight:400;margin-top:2px}
+input[type=text],input[type=tel],textarea,select{
+  width:100%;background:var(--panel-2);color:var(--text);border:1px solid var(--line-soft);
+  border-radius:11px;padding:13px 14px;font-family:inherit;font-size:16px;line-height:1.6;
+  transition:border-color .18s,box-shadow .18s;
+}
+input::placeholder,textarea::placeholder{color:#6B6862}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,162,39,.14)}
+textarea{min-height:88px;resize:vertical}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{position:relative;display:inline-flex}
+.opt input{position:absolute;opacity:0;width:0;height:0}
+.opt span{
+  display:inline-block;border:1px solid var(--line-soft);background:var(--panel-2);color:var(--text);
+  padding:9px 14px;border-radius:999px;font-size:14px;cursor:pointer;transition:.18s;user-select:none;
+}
+.opt input:checked+span{background:var(--gold);border-color:var(--gold);color:#15130B;font-weight:600}
+.opt input:focus-visible+span{box-shadow:0 0 0 3px rgba(201,162,39,.25)}
+.field.bad input:not([type=radio]):not([type=checkbox]),.field.bad textarea{border-color:var(--warn);box-shadow:0 0 0 3px rgba(224,120,95,.10)}
+.field.bad .opts{outline:1px dashed rgba(224,120,95,.45);outline-offset:6px;border-radius:12px}
+.msg{display:none;color:var(--warn);font-size:13px;margin-top:7px}
+.field.bad .msg{display:block}
+/* ---------- actions ---------- */
+.actions{margin-top:26px;display:grid;gap:10px}
+button{font-family:inherit;font-size:16px;border-radius:12px;padding:15px 18px;cursor:pointer;border:1px solid transparent;transition:.18s;font-weight:600}
+.primary{background:linear-gradient(180deg,var(--gold-soft),var(--gold));color:#15130B;box-shadow:0 8px 24px rgba(201,162,39,.18)}
+.primary:active{transform:translateY(1px)}
+.ghost{background:transparent;color:var(--gold);border-color:var(--line)}
+.ghost:active{background:var(--gold-dim)}
+.note{color:var(--muted);font-size:12.5px;text-align:center;margin:4px 0 0}
+.toast{
+  position:fixed;inset:auto 0 22px 0;margin:0 auto;width:max-content;max-width:88%;
+  background:var(--gold);color:#15130B;font-weight:600;font-size:14px;padding:10px 18px;border-radius:999px;
+  opacity:0;transform:translateY(10px);pointer-events:none;transition:.25s;z-index:60
+}
+.toast.on{opacity:1;transform:translateY(0)}
+footer{text-align:center;margin-top:34px;color:#5F5B54;font-size:12px;line-height:1.9}
+footer b{color:var(--gold);font-weight:600;font-family:"Noto Nastaliq Urdu",serif;font-size:15px}
+@media (max-width:380px){h1{font-size:22px}.mark{font-size:32px}}
+</style>
+</head>
+<body>
+<div class="progress"><span id="bar"></span></div>
+
+<div class="wrap">
+<header>
+  <h1 class="mark">علامتك<span>ALAMATAK</span></h1>
+  <div class="rule"><i></i>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg>
+  <i></i></div>
+  <h2 style="font-size:26px;font-weight:700;margin:18px 0 8px;line-height:1.5">خلينا نظبط شكل الموقع</h2>
+  <p class="lead">٥ أسئلة في ٥ أقسام، مش هياخدوا منك دقيقة. دي تفاصيل الشكل بس، وفي الآخر دوس زرار واحد فالإجابات توصلك على واتساب.</p>
+  <div class="meta"><span class="chip">دقيقة واحدة</span><span class="chip">بدون تسجيل</span><span class="chip">الإجابات على واتساب</span></div>
+</header>
+
+<form id="brief" novalidate>
+
+<section data-title="الألوان">
+  <div class="sec-head"><span class="num">١</span><h2>الألوان</h2></div>
+  <p class="sec-sub">ذوقك هو اللي هيحكم على شكل الموقع.</p>
+
+  <div class="field" data-label="الألوان المفضلة" data-required="1">
+    <label class="q">عندك ألوان بتحبها للنشاط بتاعك؟ <span class="req">*</span></label>
+    <div class="opts">
+      <label class="opt"><input type="radio" name="f1" value="أزرق"><span>أزرق</span></label>
+      <label class="opt"><input type="radio" name="f1" value="أحمر"><span>أحمر</span></label>
+      <label class="opt"><input type="radio" name="f1" value="أسود وذهبي"><span>أسود وذهبي</span></label>
+      <label class="opt"><input type="radio" name="f1" value="أخضر"><span>أخضر</span></label>
+      <label class="opt"><input type="radio" name="f1" value="أبيض ورمادي"><span>أبيض ورمادي</span></label>
+      <label class="opt"><input type="radio" name="f1" value="سيبها ليك"><span>سيبها ليك</span></label>
+    </div>
+    <span class="msg">اختار لون واحد، ولو عندك ألوان تانية اكتبها في الخانة اللي تحت.</span>
+  </div>
+
+  <div class="field" data-label="ألوان تانية أو كود لون">
+    <label class="q" for="f2">ألوان تانية أو كود لون <span class="hint">اختياري — مثال: #C9A227 أو كحلي وذهبي</span></label>
+    <input id="f2" type="text" name="f2" placeholder="مثال: كحلي وذهبي، أو #1E3A8A">
+  </div>
+</section>
+
+<section data-title="اللوجو">
+  <div class="sec-head"><span class="num">٢</span><h2>اللوجو</h2></div>
+  <p class="sec-sub">عشان نعرف نبدأ بلوجوك ولا نعمله إحنا.</p>
+
+  <div class="field" data-label="اللوجو" data-required="1">
+    <label class="q">اللوجو بتاعك إيه نظامه؟ <span class="req">*</span></label>
+    <div class="opts">
+      <label class="opt"><input type="radio" name="f3" value="عندي لوجو جاهز"><span>عندي لوجو جاهز</span></label>
+      <label class="opt"><input type="radio" name="f3" value="محتاج نعمل لوجو"><span>محتاج نعمل لوجو</span></label>
+      <label class="opt"><input type="radio" name="f3" value="عندي بس محتاج تعديل"><span>عندي بس محتاج تعديل</span></label>
+    </div>
+    <span class="msg">اختار واحدة من التلاتة.</span>
+  </div>
+
+  <p class="hint" style="margin-top:12px">ابعت اللوجو على واتساب بعد ما تبعت الإجابات.</p>
+</section>
+
+<section data-title="لغة النصوص">
+  <div class="sec-head"><span class="num">٣</span><h2>لغة النصوص</h2></div>
+  <p class="sec-sub">على حسب عميلك.</p>
+
+  <div class="field" data-label="لغة النصوص" data-required="1">
+    <label class="q">نصوص الموقع تبقى بأي لغة؟ <span class="req">*</span></label>
+    <div class="opts">
+      <label class="opt"><input type="radio" name="f4" value="عربي"><span>عربي</span></label>
+      <label class="opt"><input type="radio" name="f4" value="إنجليزي"><span>إنجليزي</span></label>
+      <label class="opt"><input type="radio" name="f4" value="الاتنين"><span>الاتنين</span></label>
+    </div>
+    <span class="msg">اختار اللغة اللي هتكتب بيها.</span>
+  </div>
+</section>
+
+<section data-title="الصور">
+  <div class="sec-head"><span class="num">٤</span><h2>الصور</h2></div>
+  <p class="sec-sub">الصور بتفرق كتير في الشكل النهائي.</p>
+
+  <div class="field" data-label="الصور" data-required="1">
+    <label class="q">عندك صور جاهزة للموقع؟ <span class="req">*</span></label>
+    <div class="opts">
+      <label class="opt"><input type="radio" name="f5" value="عندي صور جاهزة"><span>عندي صور جاهزة</span></label>
+      <label class="opt"><input type="radio" name="f5" value="محتاج صور"><span>محتاج صور</span></label>
+      <label class="opt"><input type="radio" name="f5" value="هبعت بعدين"><span>هبعت بعدين</span></label>
+    </div>
+    <span class="msg">اختار واحدة، ولو هتبعت بعدين ابعتهم على واتساب.</span>
+  </div>
+</section>
+
+<section data-title="حسابات التواصل">
+  <div class="sec-head"><span class="num">٥</span><h2>حسابات التواصل</h2></div>
+  <p class="sec-sub">لو عندك صفحات، هنحطها في الموقع.</p>
+
+  <div class="field" data-label="فيسبوك">
+    <label class="q" for="f6">فيسبوك <span class="hint">اختياري</span></label>
+    <input id="f6" type="text" name="f6" dir="ltr" placeholder="https://facebook.com/..." autocomplete="off">
+  </div>
+
+  <div class="field" data-label="إنستجرام">
+    <label class="q" for="f7">إنستجرام <span class="hint">اختياري</span></label>
+    <input id="f7" type="text" name="f7" dir="ltr" placeholder="https://instagram.com/..." autocomplete="off">
+  </div>
+
+  <div class="field" data-label="تيك توك">
+    <label class="q" for="f8">تيك توك <span class="hint">اختياري</span></label>
+    <input id="f8" type="text" name="f8" dir="ltr" placeholder="https://tiktok.com/@..." autocomplete="off">
+  </div>
+
+  <div class="field" data-label="حساب تاني">
+    <label class="q" for="f9">حساب تاني <span class="hint">اختياري — لو حابب تضيف لينك زيادة</span></label>
+    <input id="f9" type="text" name="f9" dir="ltr" placeholder="أي لينك تاني" autocomplete="off">
+  </div>
+</section>
+
+<div class="actions">
+  <button type="submit" class="primary" id="send">ابعت الإجابات على واتساب</button>
+  <button type="button" class="ghost" id="copy">انسخ الإجابات</button>
+</div>
+
+<footer>
+  <b>علامتك</b><br>
+  تصميم وبرمجة مواقع ومتاجر إلكترونية — <span dir="ltr">Alamatak</span>
+</footer>
+<p style="margin:28px 0 0;padding:15px 16px;border:1px solid var(--line);border-radius:12px;background:var(--gold-dim);color:var(--gold-soft);font-size:17px;font-weight:700;line-height:1.8;text-align:center">لازم تملا كل الحقول اللي عليها نجمة حمرا. لو سبت حقل منهم فاضي، واتساب مش هيفتح.</p>
+</form>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+(function(){
+  var WA = '201039893016';
+  var KEY = 'alamatak-details-v1';
+  var AR = ['١','٢','٣','٤','٥','٦','٧','٨','٩','١٠'];
+  var form = document.getElementById('brief');
+  var bar = document.getElementById('bar');
+  var toast = document.getElementById('toast');
+  var fields = [].slice.call(document.querySelectorAll('.field'));
+  var sections = [].slice.call(document.querySelectorAll('section'));
+
+  function boxes(f){ return [].slice.call(f.querySelectorAll('input[type=radio],input[type=checkbox]')); }
+  function val(f){
+    var b = boxes(f);
+    if (b.length) return b.filter(function(x){return x.checked;}).map(function(x){return x.value;}).join('، ');
+    var el = f.querySelector('input,textarea,select');
+    return el ? el.value.trim() : '';
+  }
+  function setBad(f, bad){ f.classList.toggle('bad', bad); }
+  function phoneOk(v){ var d = v.replace(/[^0-9]/g,''); return d.length >= 10 && d.length <= 15; }
+
+  function progress(){
+    var filled = fields.filter(function(f){ return val(f) !== ''; }).length;
+    bar.style.width = Math.round(filled / fields.length * 100) + '%';
+  }
+
+  function validate(){
+    var first = null;
+    fields.forEach(function(f){
+      if (f.getAttribute('data-required') !== '1') { setBad(f,false); return; }
+      var v = val(f), bad = (v === '');
+      if (!bad && f.getAttribute('data-type') === 'phone') bad = !phoneOk(v);
+      setBad(f, bad);
+      if (bad && !first) first = f;
+    });
+    return first;
+  }
+
+  function dateStr(){
+    try { return new Date().toLocaleDateString('ar-EG', {day:'numeric', month:'long', year:'numeric'}); }
+    catch(e){ return new Date().toLocaleDateString(); }
+  }
+
+  function build(){
+    var out = ['*تفاصيل التصميم — علامتك*', dateStr()];
+    sections.forEach(function(s, i){
+      var rows = [];
+      [].slice.call(s.querySelectorAll('.field')).forEach(function(f){
+        var v = val(f);
+        if (v) rows.push('• ' + f.getAttribute('data-label') + ': ' + v);
+      });
+      if (rows.length){
+        out.push('');
+        out.push('*' + AR[i] + '. ' + s.getAttribute('data-title') + '*');
+        out = out.concat(rows);
+      }
+    });
+    out.push('');
+    out.push('— اتبعتت من صفحة تفاصيل التصميم');
+    return out.join('\n');
+  }
+
+  function flash(msg){
+    toast.textContent = msg;
+    toast.classList.add('on');
+    clearTimeout(flash.t);
+    flash.t = setTimeout(function(){ toast.classList.remove('on'); }, 2600);
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var first = validate();
+    if (first){
+      first.scrollIntoView({behavior:'smooth', block:'center'});
+      flash('لسه فاضل كام حقل — علّمناهم بالأحمر');
+      return;
+    }
+    var text = build();
+    var url = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(text);
+    var w = window.open(url, '_blank');
+    if (!w) window.location.href = url;
+    flash('بنتقل بيك على واتساب…');
+  });
+
+  document.getElementById('copy').addEventListener('click', function(){
+    var text = build();
+    var done = function(){ flash('الإجابات اتنسخت — ابعتها على واتساب'); };
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch(err){ flash('مقدرناش ننسخ، اختار النص بإيدك'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  form.addEventListener('input', function(){ progress(); save(); });
+  form.addEventListener('change', function(){ progress(); save(); });
+
+  function save(){
+    var data = {};
+    fields.forEach(function(f){
+      var b = boxes(f);
+      data[f.getAttribute('data-label')] = b.length
+        ? b.filter(function(x){return x.checked;}).map(function(x){return x.value;})
+        : (f.querySelector('input,textarea,select') || {}).value || '';
+    });
+    try { localStorage.setItem(KEY, JSON.stringify(data)); } catch(e){}
+  }
+  function restore(){
+    var raw; try { raw = localStorage.getItem(KEY); } catch(e){ return; }
+    if (!raw) return;
+    var data; try { data = JSON.parse(raw); } catch(e){ return; }
+    fields.forEach(function(f){
+      var v = data[f.getAttribute('data-label')];
+      if (v === undefined) return;
+      var b = boxes(f);
+      if (b.length){
+        if (Array.isArray(v)) b.forEach(function(x){ x.checked = v.indexOf(x.value) > -1; });
+      } else {
+        var el = f.querySelector('input,textarea,select');
+        if (el && typeof v === 'string') el.value = v;
+      }
+    });
+  }
+
+  fields.forEach(function(f){
+    var el = f.querySelector('input,textarea,select');
+    if (!el) return;
+    el.addEventListener('blur', function(){
+      if (f.getAttribute('data-required') !== '1') return;
+      var v = val(f);
+      var bad = (v === '') || (f.getAttribute('data-type') === 'phone' && !phoneOk(v));
+      setBad(f, bad);
+    });
+  });
+
+  window.__brief = {build:build, validate:validate, val:val};
+  restore(); progress();
+})();
+</script>
+</body>
+</html>
+
