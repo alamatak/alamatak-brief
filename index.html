@@ -75,6 +75,26 @@ textarea{min-height:88px;resize:vertical}
 }
 .opt input:checked+span{background:var(--gold);border-color:var(--gold);color:#15130B;font-weight:600}
 .opt input:focus-visible+span{box-shadow:0 0 0 3px rgba(201,162,39,.25)}
+/* ---------- packages (cards) ---------- */
+.pkgs{display:grid;gap:10px;width:100%}
+.pkgs .opt{display:block;width:100%}
+.pkgs .opt span.pkg-card{
+ display:block;width:100%;padding:13px 14px;border-radius:12px;
+ background:var(--panel-2);border:1px solid var(--line-soft);
+ transition:border-color .18s,background .18s,box-shadow .18s;
+}
+.pkgs .opt:hover span.pkg-card{border-color:var(--line)}
+.pkgs .opt input:checked+span.pkg-card{
+ background:linear-gradient(180deg,rgba(201,162,39,.16),rgba(201,162,39,.06));
+ border-color:var(--gold);color:var(--text);font-weight:400;
+ box-shadow:inset 0 0 0 1px rgba(201,162,39,.35);
+}
+.pkg-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.pkg-name{font-size:15px;font-weight:600;line-height:1.5}
+.pkg-price{font-size:13px;font-weight:600;color:var(--gold-soft);white-space:nowrap}
+.pkgs .opt input:checked+span.pkg-card .pkg-price{color:var(--gold)}
+.pkg-desc{display:block;color:var(--muted);font-size:13px;line-height:1.7;margin-top:4px}
+.pkgs .opt input:checked+span.pkg-card .pkg-desc{color:var(--text);opacity:.85}
 .field.bad input:not([type=radio]):not([type=checkbox]),.field.bad textarea{border-color:var(--warn);box-shadow:0 0 0 3px rgba(224,120,95,.10)}
 .field.bad .opts{outline:1px dashed rgba(224,120,95,.45);outline-offset:6px;border-radius:12px}
 .msg{display:none;color:var(--warn);font-size:13px;margin-top:7px}
@@ -162,12 +182,42 @@ footer b{color:var(--gold);font-weight:600;font-family:"Noto Nastaliq Urdu",seri
 
   <div class="field" data-label="الباقة المختارة">
     <label class="q">إيه الباقة اللي تناسبك؟</label>
-    <div class="opts">
-      <label class="opt"><input type="radio" name="f21" value="باقة الإعلان — موقعك علينا مقابل إعلان عننا على صفحاتك ونشاطك التجاري"><span>باقة الإعلان</span></label>
-      <label class="opt"><input type="radio" name="f21" value="باقة الصفحة — صفحة هبوط بسيطة (من ٥٠ لـ ١٥٠ جنيه)"><span>باقة الصفحة</span></label>
-      <label class="opt"><input type="radio" name="f21" value="الباقة المتوسطة — أكتر من صفحة + تواصل + معرض صور (من ٢٠٠ لـ ٥٠٠ جنيه)"><span>الباقة المتوسطة</span></label>
-      <label class="opt"><input type="radio" name="f21" value="الباقة الكاملة — لوحة تحكم + صفحات + تواصل + إدارة محتوى (من ٧٠٠ لـ ١٥٠٠ جنيه)"><span>الباقة الكاملة</span></label>
-      <label class="opt"><input type="radio" name="f21" value="مش متأكد — ساعدني أختار"><span>مش متأكد</span></label>
+    <div class="opts pkgs">
+      <label class="opt pkg">
+        <input type="radio" name="f21" value="باقة الإعلان — العميل يعمللي إعلان في نشاطه التجاري، وأنا أعملّه الموقع — السعر: بالاتفاق">
+        <span class="pkg-card">
+          <span class="pkg-top"><span class="pkg-name">باقة الإعلان</span><span class="pkg-price">بالاتفاق</span></span>
+          <span class="pkg-desc">العميل يعمللي إعلان في نشاطه التجاري، وأنا أعملّه الموقع.</span>
+        </span>
+      </label>
+      <label class="opt pkg">
+        <input type="radio" name="f21" value="باقة الصفحة — صفحة واحدة بسيطة وسريعة — من ٥٠ لـ ١٥٠ جنيه">
+        <span class="pkg-card">
+          <span class="pkg-top"><span class="pkg-name">باقة الصفحة</span><span class="pkg-price">من ٥٠ لـ ١٥٠ جنيه</span></span>
+          <span class="pkg-desc">صفحة واحدة بسيطة وسريعة.</span>
+        </span>
+      </label>
+      <label class="opt pkg">
+        <input type="radio" name="f21" value="الباقة المتوسطة — أكتر من صفحة + بيانات تواصل — من ٢٠٠ لـ ٥٠٠ جنيه">
+        <span class="pkg-card">
+          <span class="pkg-top"><span class="pkg-name">الباقة المتوسطة</span><span class="pkg-price">من ٢٠٠ لـ ٥٠٠ جنيه</span></span>
+          <span class="pkg-desc">أكتر من صفحة + بيانات تواصل.</span>
+        </span>
+      </label>
+      <label class="opt pkg">
+        <input type="radio" name="f21" value="الباقة الكاملة — موقع كامل بلوحة إدارة — من ٧٠٠ لـ ١٥٠٠ جنيه">
+        <span class="pkg-card">
+          <span class="pkg-top"><span class="pkg-name">الباقة الكاملة</span><span class="pkg-price">من ٧٠٠ لـ ١٥٠٠ جنيه</span></span>
+          <span class="pkg-desc">موقع كامل بلوحة إدارة.</span>
+        </span>
+      </label>
+      <label class="opt pkg">
+        <input type="radio" name="f21" value="مش متأكد — سيبها عليّا وأنا أقترح">
+        <span class="pkg-card">
+          <span class="pkg-top"><span class="pkg-name">مش متأكد</span></span>
+          <span class="pkg-desc">سيبها عليّا وأنا أقترح.</span>
+        </span>
+      </label>
     </div>
   </div>
   <p class="hint" style="margin-top:12px">الأسعار تقديرية وبتتأكد حسب حجم الشغل.</p>
